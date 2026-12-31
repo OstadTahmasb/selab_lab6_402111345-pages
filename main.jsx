@@ -26,7 +26,7 @@ function render() {
   const active = Object.hasOwn(pages, hash) ? hash : 'verify';
   const [heading, steps] = pages[active];
   root.render(<>
-    <header><strong>CI/CD &nbsp; / &nbsp; Field guide</strong><Navigation active={active} /></header>
+    <header><strong>CI/CD &nbsp; / &nbsp; Release field guide</strong><Navigation active={active} /></header>
     <section><small>SOFTWARE LAB &nbsp; / &nbsp; 06</small><h1>{heading}</h1></section>
     <div>{steps.map(([title, text], i) => <Stage key={title} number={i+1} title={title}>{text}</Stage>)}</div>
   </>);
